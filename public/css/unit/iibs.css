@@ -1,0 +1,175 @@
+/* Container umum */
+.project-details-iibs {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Header di dalam konten */
+.project-details-iibs .iibs-header {
+  text-align: center;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.project-details-iibs .iibs-header h2 {
+  font-size: 30px;
+  color: #006837;
+  margin-bottom: 10px;
+}
+
+.project-details-iibs .iibs-header img {
+  display: block;
+  margin: 0 auto 15px auto; /* logo pas di tengah */
+  height: 300px;
+  width: auto;
+  max-width: 100%; /* biar nggak kepotong di HP */
+}
+
+/* Profil */
+/* Profil */
+.project-details-iibs .iibs-profile {
+  display: flex;
+  justify-content: center; /* isi konten di tengah halaman */
+  margin-bottom: 20px;
+}
+
+.project-details-iibs .iibs-profile-left {
+  display: flex;
+  flex-direction: column; /* foto di atas, nama di bawah */
+  align-items: center;    /* posisi tengah */
+  text-align: center;
+}
+
+.project-details-iibs .iibs-profile-left img {
+  max-width: 200px;   /* atur sesuai kebutuhan */
+  width: 100%;
+  border-radius: 6px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.project-details-iibs .iibs-name {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Judul section (Visi, Misi) */
+.project-details-iibs .iibs-section-title {
+  font-weight: bold;
+  margin-top: 20px;
+  font-size: 18px;
+  color: #006837;
+}
+
+/* List misi */
+.project-details-iibs ol {
+  margin: 10px 0 20px 20px;
+}
+
+.project-details-iibs ol li {
+  margin-bottom: 8px;
+}
+
+/* Galeri */
+/* ==== Slideshow ==== */
+.slideshow-container {
+    position: relative;
+    max-width: 800px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    cursor: grab;
+    height: 450px; /* sesuaikan tinggi container */
+}
+
+.mySlides {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.mySlides img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    user-select: none;
+}
+
+.mySlides.active {
+    opacity: 1;
+    z-index: 2;
+}
+
+.dots {
+    text-align: center;
+    padding: 15px 0;
+}
+
+.dot {
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    margin: 0 5px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.dot.active, .dot:hover {
+    background-color: #717171;
+}
+
+
+/* ==================== */
+/*    RESPONSIVE CSS    */
+/* ==================== */
+@media (max-width: 992px) {
+  .project-details-iibs .iibs-profile {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .project-details-iibs .iibs-gallery {
+    flex-direction: column;
+  }
+
+  .project-details-iibs .iibs-gallery-right {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .project-details-iibs .iibs-gallery-right img {
+    flex: 1 1 calc(50% - 10px);
+  }
+}
+
+@media (max-width: 576px) {
+  .project-details-iibs .iibs-header h2 {
+    font-size: 22px;
+  }
+
+  .project-details-iibs .iibs-profile img {
+    width: 100px;
+  }
+
+  .project-details-iibs .iibs-section-title {
+    font-size: 16px;
+  }
+
+  .project-details-iibs .iibs-name {
+    font-size: 12px;
+  }
+}
+
+

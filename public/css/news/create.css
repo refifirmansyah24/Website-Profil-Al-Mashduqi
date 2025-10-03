@@ -1,0 +1,93 @@
+/* ===== Styling khusus halaman create.php ===== */
+
+/* Bungkus utama */
+.page-create {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Page Header */
+.page-header {
+  margin-bottom: 50px; /* kasih jarak ke bawah */
+}
+.page-create .container {
+  margin-top: 40px; /* kasih jarak 40px */
+}
+
+.page-header-box h1 {
+  font-size: 36px;
+  color: #006837;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Container Form */
+.page-create .container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Heading form */
+.page-create .container > h1 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #444;
+}
+
+/* Label form */
+.page-create label {
+  font-weight: bold;
+  color: #006837;
+}
+
+/* Input dan textarea */
+.page-create .form-control {
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-shadow: none;
+  transition: border-color 0.3s;
+}
+
+.page-create .form-control:focus {
+  border-color: #006837;
+  box-shadow: 0 0 4px rgba(0,104,55,0.3);
+}
+
+/* Alert */
+.page-create .alert {
+  border-radius: 6px;
+}
+
+/* Tombol */
+.page-create .btn-primary {
+  background-color: #006837;
+  border-color: #006837;
+  border-radius: 6px;
+  padding: 8px 20px;
+}
+
+.page-create .btn-primary:hover {
+  background-color: #004d29;
+  border-color: #004d29;
+}
+
+.page-create .btn-secondary {
+  border-radius: 6px;
+  padding: 8px 20px;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .page-header-box h1 {
+    font-size: 24px;
+  }
+
+  .page-create .container {
+    padding: 20px;
+  }
+}
